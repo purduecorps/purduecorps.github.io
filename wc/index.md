@@ -24,10 +24,10 @@ conference:
   flyer:
     url: "/assets/images/wc2027/CORPS-WC-2027_Flyer.png"
   sessions:
-    - title: "TBA"
-    - title: "TBA"
-    - title: "TBA"
-    - title: "TBA"
+    - title: "Amazed by the Grace of Our Triune Redemption"
+    - title: "Living in Unity as the Trinity’s Temple"
+    - title: "Praying for Strength to Know the Trinity’s Love"
+    - title: "Walking in Holiness by the Trinity’s Power"
   workshops-a:
     - title: "Discerning Reality — The Quest to Know What’s Really Real"
       desc: >-
